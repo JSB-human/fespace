@@ -1,0 +1,5 @@
+{
+  "name": "(주)미래생태공간",
+  "description": "산림환경조사, DB 구축, 산림공간정보 기술개발 및 연구 학술조사를 전문으로 하는 스마트 산림 솔루션 기업 (주)미래생태공간의 공식 홈페이지입니다.",
+  "requestFramePermissions": ["geolocation"]
+}
